@@ -1,11 +1,10 @@
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls#@OutlineReleasedKey
 hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&obfs=salamander&obfs-password=Telegram%40vpnjey&insecure=0&sni=de2.jey.cc.cd#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1🐹
 hysteria2://1798449136%3A4d35323b-a292-4fc3-b61d-2d9dc5b51cfe%3AeegxCTkvj8Go8eBjADsyWdKtLR37V7rjCujzjESokc0@84.38.185.57:36117?security=tls&obfs=salamander&obfs-password=fbc3a41c559ee748addc954c9528734684c2235f486fed5d&insecure=1&allowInsecure=1&sni=us3.lumacache.com#%40orangevpns_bot%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86
-hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolfrzb.com&path=%2f&allow_insecure=1#%F0%9F%87%B3%F0%9F%87%B1249394%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FLonUp_M
-hysteria2://4afd4e1b1b0edd429b10d800a1cf64a7@47.89.232.46:8443?sni=hysteria2.local%2cus&path=%2f&allow_insecure=1#%F0%9F%87%BA%F0%9F%87%B8249393%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FLonUp_M
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.27.231&path=%2f&allow_insecure=1#@OutlineReleasedKey
+hysteria2://f6808c61-2b23-4285-aec6-9bb2f74dc6dd@92.42.102.225:443/?insecure=1&sni=fn.acekai.ru#%F0%9F%87%AB%F0%9F%87%AE249687%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FLonUp_M
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&insecure=0#@OutlineReleasedKey
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?security=tls&sni=app.streamru30.net#@OutlineReleasedKey
-hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolfrzb.com#@OutlineReleasedKey
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls#@OutlineReleasedKey
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443/?security=tls&sni=promo.betust.net#@OutlineReleasedKey
 hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?security=tls&obfs=salamander&obfs-password=uw9b2qq5rx&insecure=0&sni=fiproxy1.lockdwn.com#Telegram:@v2rayng3
-hysteria2://54d2f622-fd71-4f5f-8813-832b68f4ca3b@104.165.205.42:8443?sni=speedtestmark.com&path=%2f&allow_insecure=1#%F0%9F%87%B1%F0%9F%87%BB249395%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FLonUp_M
+hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolfrzb.com#@OutlineReleasedKey
+hysteria2://f6808c61-2b23-4285-aec6-9bb2f74dc6dd@92.42.102.225:443/?insecure=1&sni=fn.acekai.ru#%F0%9F%94%B638@oneclickvpnkeys
